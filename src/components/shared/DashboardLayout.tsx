@@ -1,6 +1,7 @@
+import { SidebarProvider } from '../ui/sidebar'
 import AppNavbar  from './navbar/AppNavbar'
 import { Outlet } from 'react-router-dom'
-import AppSidebar from './sidebar/Appsidebar'
+import AppSidebar from './sidebar/AppSidebar'
 
 const DashboardLayout = () => {
   return (

@@ -24,7 +24,7 @@ const AppNavbar = () => {
 
       {/* Left — sidebar toggle + search */}
       <div className="flex items-center gap-3">
-        <SidebarTrigger asChild>
+        <SidebarTrigger>
           <Button variant="ghost" size="icon"
                   className="text-gray-500 hover:text-gray-900
                              dark:text-zinc-400 dark:hover:text-white">

@@ -1,10 +1,11 @@
 import { Routes, Route, Navigate } from 'react-router-dom'
-
 import LoginPage       from '@/pages/login/LoginPage'
-// import DashboardPage   from '@/pages/dashboard/DashboardPage'
 import ProtectedRoute from './router/ProtectedRoute'
 import DashboardLayout from './components/shared/DashboardLayout'
 import DashboardPage from './pages/dashboard/DashboardPage'
+import LoansPage from './pages/loan/LoanPage'
+import CreateLoanPage from './pages/loan/create/CreateLoanpage'
+import LoanProductsPage from './pages/loan/products/LoanProductPage'
 
 const App = () => {
   return (
@@ -17,10 +18,11 @@ const App = () => {
       <Route element={<ProtectedRoute />}>
           <Route element={<DashboardLayout />}>
           <Route path="/dashboard" element={<DashboardPage />} />
-        {/* <Route path="/dashboard" element={<DashboardPage />} /> */}
+          <Route path="/loans" element={<LoansPage />} />
+          <Route path="/loans/create" element={<CreateLoanPage />} />
+          <Route path="/loans/products" element={<LoanProductsPage />} />
 
         {/* You will keep adding routes here as you build each module */}
-        {/* <Route path="/loans"      element={<LoansPage />} /> */}
         {/* <Route path="/clients"    element={<ClientsPage />} /> */}
         {/* <Route path="/accounting" element={<AccountingPage />} /> */}
         </Route>
